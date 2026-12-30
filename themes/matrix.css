@@ -1,0 +1,169 @@
+/* Matrix — monochrome amber Pip-Boy / Fallout CRT terminal. */
+
+:root, .light {
+  --font-sans: "Bahnschrift", "Roboto Condensed", "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", Consolas, "Courier New", monospace;
+  --radius: 0.15rem;
+
+  --canvas: #f6efd9;
+  --ink: #2a200a;
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --card: #faf4e3;
+  --card-foreground: #2a200a;
+  --popover: #f0e8d0;
+  --popover-foreground: #2a200a;
+
+  --primary: #8f5600;
+  --primary-foreground: #fff8e8;
+  --ring: #a35c00;
+  --timeline-accent: #9a6200;
+  --file-accent: #8a5a00;
+
+  --muted-foreground: #5e4a20;
+  --readback-foreground: #5a4b26;
+  --subtle-foreground: #6d5a2f;
+  --sidebar-foreground: #2a200a;
+  --sidebar-accent-foreground: #2a200a;
+  --secondary-foreground: #2a200a;
+  --accent-foreground: #2a200a;
+
+  --sidebar: #eee5cd;
+  --secondary: #ebe1c8;
+  --accent: #e7dcc1;
+  --muted: #e0d4b7;
+  --surface-recessed: color-mix(in oklab, var(--ink) 5%, transparent);
+  --surface-recessed-solid: #eee5cd;
+  --surface-recessed-soft-solid: #f0e8d0;
+  --surface-raised: color-mix(in oklab, var(--ink) 2.5%, transparent);
+  --surface-raised-solid: #f0e8d0;
+  --surface-scrim: color-mix(in oklab, var(--canvas) 90%, transparent);
+
+  --state-hover: color-mix(in oklab, var(--ink) 6%, transparent);
+  --state-active: color-mix(in oklab, var(--primary) 12%, transparent);
+  --sidebar-accent: #e3d8bb;
+  --surface-selected: color-mix(in oklab, var(--primary) 12%, transparent);
+  --surface-selected-border: color-mix(in oklab, var(--ring) 45%, transparent);
+
+  --border: #c8b78f;
+  --border-hairline: #d2c29c;
+  --border-seam: #ded2b5;
+  --border-seam-vertical: var(--border-seam);
+  --sidebar-border: #d0c09a;
+  --input: #a89468;
+
+  --destructive: #a63a1f;
+  --destructive-foreground: #ffffff;
+  --destructive-text: #a63a1f;
+  --warning: #7d5200;
+  --warning-text: #7d5200;
+  --attention: #8a4f00;
+  --success: #6b6219;
+  --diff-added: #6b6219;
+  --diff-removed: #a63a1f;
+  --pr-merged: #7d5200;
+
+  --ansi-0: #2a200a;  --ansi-bg-fg-0: #fff8e8;
+  --ansi-1: #a63a1f;  --ansi-bg-fg-1: #fff8e8;
+  --ansi-2: #6b6219;  --ansi-bg-fg-2: #fff8e8;
+  --ansi-3: #7d5200;  --ansi-bg-fg-3: #fff8e8;
+  --ansi-4: #7a5a1f;  --ansi-bg-fg-4: #fff8e8;
+  --ansi-5: #8a4a2a;  --ansi-bg-fg-5: #fff8e8;
+  --ansi-6: #6b5a28;  --ansi-bg-fg-6: #fff8e8;
+  --ansi-7: #2a200a;  --ansi-bg-fg-7: #fff8e8;
+  --ansi-8: #6d5a2f;  --ansi-bg-fg-8: #fff8e8;
+  --ansi-9: #a63a1f;  --ansi-bg-fg-9: #fff8e8;
+  --ansi-10: #6b6219; --ansi-bg-fg-10: #fff8e8;
+  --ansi-11: #7d5200; --ansi-bg-fg-11: #fff8e8;
+  --ansi-12: #7a5a1f; --ansi-bg-fg-12: #fff8e8;
+  --ansi-13: #8a4a2a; --ansi-bg-fg-13: #fff8e8;
+  --ansi-14: #6b5a28; --ansi-bg-fg-14: #fff8e8;
+  --ansi-15: #2a200a; --ansi-bg-fg-15: #fff8e8;
+}
+
+.dark {
+  --font-sans: "Bahnschrift", "Roboto Condensed", "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", Consolas, "Courier New", monospace;
+  --radius: 0.15rem;
+
+  --canvas: #0a0b05;
+  --ink: #ffbd45;
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --card: #0f1108;
+  --card-foreground: #ffbd45;
+  --popover: #13160b;
+  --popover-foreground: #ffbd45;
+
+  --primary: #ffb000;
+  --primary-foreground: #151000;
+  --ring: #ffc857;
+  --timeline-accent: #ffb000;
+  --file-accent: #e6a23c;
+
+  --muted-foreground: #c79a3a;
+  --readback-foreground: #d3a84a;
+  --subtle-foreground: #a8822f;
+  --sidebar-foreground: #ffbd45;
+  --sidebar-accent-foreground: #ffdf9e;
+  --secondary-foreground: #ffbd45;
+  --accent-foreground: #ffcf70;
+
+  --sidebar: #0c0e06;
+  --secondary: #15170c;
+  --accent: #1a1c0e;
+  --muted: #1e2011;
+  --surface-recessed: color-mix(in oklab, var(--ink) 5%, transparent);
+  --surface-recessed-solid: #0c0e06;
+  --surface-recessed-soft-solid: #101207;
+  --surface-raised: color-mix(in oklab, var(--ink) 3%, transparent);
+  --surface-raised-solid: #111309;
+  --surface-scrim: color-mix(in oklab, var(--canvas) 90%, transparent);
+
+  --state-hover: color-mix(in oklab, var(--ink) 8%, transparent);
+  --state-active: color-mix(in oklab, var(--primary) 14%, transparent);
+  --sidebar-accent: #201b0b;
+  --surface-selected: color-mix(in oklab, var(--primary) 16%, transparent);
+  --surface-selected-border: color-mix(in oklab, var(--ring) 50%, transparent);
+
+  --border: #4a3c17;
+  --border-hairline: #3e3414;
+  --border-seam: #2b250f;
+  --border-seam-vertical: var(--border-seam);
+  --sidebar-border: #3b3214;
+  --input: #6e5a24;
+
+  --destructive: #ef6a32;
+  --destructive-foreground: #1a0900;
+  --destructive-text: #f07a45;
+  --warning: #ffb000;
+  --warning-text: #ffc857;
+  --attention: #ff9f1c;
+  --success: #d4b23c;
+  --diff-added: #d4b23c;
+  --diff-removed: #ef6a32;
+  --pr-merged: #e8a03a;
+
+  --ansi-0: #1a170b;  --ansi-bg-fg-0: #ffdf9e;
+  --ansi-1: #ef6a32;  --ansi-bg-fg-1: #1a0900;
+  --ansi-2: #cdb43a;  --ansi-bg-fg-2: #141000;
+  --ansi-3: #ffb000;  --ansi-bg-fg-3: #1a1300;
+  --ansi-4: #e6a23c;  --ansi-bg-fg-4: #1a1300;
+  --ansi-5: #d98a4a;  --ansi-bg-fg-5: #1a0e00;
+  --ansi-6: #ffc857;  --ansi-bg-fg-6: #1a1500;
+  --ansi-7: #ffd98a;  --ansi-bg-fg-7: #1a1500;
+  --ansi-8: #6e5a24;  --ansi-bg-fg-8: #fff0c9;
+  --ansi-9: #ff8c4d;  --ansi-bg-fg-9: #1a0c00;
+  --ansi-10: #e6cc55; --ansi-bg-fg-10: #1a1600;
+  --ansi-11: #ffd166; --ansi-bg-fg-11: #1a1300;
+  --ansi-12: #f0b64d; --ansi-bg-fg-12: #1a1300;
+  --ansi-13: #e6a15a; --ansi-bg-fg-13: #1a0e00;
+  --ansi-14: #ffe0a3; --ansi-bg-fg-14: #1a1500;
+  --ansi-15: #fff2cc; --ansi-bg-fg-15: #1a1500;
+}
+
+/* Hide the "N images were left out of the model request" notices. */
+[data-timeline-row-kind="system"]:has(.text-warning-text),
+[data-timeline-row-kind="system"]:has(> div.flex.flex-col.gap-2 > div > button[aria-expanded]) {
+  display: none !important;
+}

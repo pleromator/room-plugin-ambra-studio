@@ -1,0 +1,450 @@
+/* Ambra CRT — terminal amber on near-black.
+   Palette-only theme for Cloudroom, built to match Otto's Ambra Pixel look.
+   Dark is the primary appearance: near-black olive canvas, amber phosphor ink,
+   orange secondary, muted green/red status LEDs. Light is a warm paper variant. */
+
+:root,
+.light {
+  --theme-enabled: 1;
+  --theme-id: amber-crt;
+
+  /* Type: terminal mono everywhere. No network fonts. */
+  --font-sans: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
+  --radius: 0;
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+  --radius-4xl: 0;
+
+  /* Anchors: warm paper, deep brown-amber ink */
+  --canvas: #fbf6e4;
+  --ink: #2a220e;
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --card: var(--canvas);
+  --card-foreground: var(--ink);
+  --popover: #fffdf5;
+  --popover-foreground: var(--ink);
+  --menu-surface: #fffdf5;
+  --menu-border: #d5c8a2;
+  --composer: #fffdf5;
+
+  /* Square terminal surfaces: no shadows, no lift. */
+  --shadow-2xs: none;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+  --shadow-2xl: none;
+  --shadow-lift: none;
+  --shadow-message: none;
+  --shadow-menu: none;
+
+  /* Accent: burnt amber for links, focus, selection */
+  --primary: #9a5b00;
+  --primary-foreground: #fffdf5;
+  --ring: var(--primary);
+  --timeline-accent: #b45309;
+  --file-accent: #8a5a00;
+
+  /* Text tiers */
+  --muted-foreground: #6b5c2a;
+  --readback-foreground: #5f5226;
+  --subtle-foreground: #6e6030;
+  --success-foreground: #3f6b16;
+  --sidebar-foreground: var(--ink);
+  --sidebar-accent-foreground: var(--ink);
+  --secondary-foreground: var(--ink);
+  --accent-foreground: var(--ink);
+
+  /* Surfaces */
+  --sidebar: #f3ecd4;
+  --secondary: #f0e8cd;
+  --accent: #f0e8cd;
+  --muted: #e8dfc1;
+  --surface-recessed: color-mix(in oklab, var(--ink) 5%, transparent);
+  --surface-recessed-solid: #f3ecd4;
+  --surface-recessed-soft-solid: #f6f0dc;
+  --surface-raised: color-mix(in oklab, var(--ink) 2.5%, transparent);
+  --surface-raised-solid: #f8f2e0;
+  --surface-scrim: color-mix(in oklab, var(--canvas) 90%, transparent);
+
+  /* State washes */
+  --state-hover: color-mix(in oklab, var(--ink) 7%, transparent);
+  --state-active: color-mix(in oklab, var(--primary) 14%, transparent);
+  --sidebar-accent: #e9e0c4;
+  --surface-selected: color-mix(in oklab, var(--primary) 14%, transparent);
+  --surface-selected-border: color-mix(in oklab, var(--primary) 45%, transparent);
+  --surface-destructive: color-mix(in oklab, var(--destructive) 7%, transparent);
+  --surface-destructive-border: color-mix(in oklab, var(--destructive) 30%, transparent);
+  --surface-attention: color-mix(in oklab, var(--attention) 12%, transparent);
+  --sidebar-search-match: #efe4bd;
+  --sidebar-search-match-border: #9a5b00;
+  --text-selection: color-mix(in oklab, var(--primary) 24%, transparent);
+  --pill-surface: #f0e8cd;
+  --pill-surface-border: #d5c8a2;
+  --pill-foreground: var(--ink);
+  --pill-icon: var(--ink);
+  --pill-shadow: none;
+  --pill-surface-selected: #e9dfc2;
+  --pill-surface-selected-border: var(--primary);
+  --skill-mention-foreground: #4f7a1f;
+  --harness-command-foreground: #6a5a24;
+  --brand-discord: #9a5b00;
+  --version-upgrade: var(--ink);
+  --room-sidebar-row-height: 1.625rem;
+  --room-sidebar-row-height-coarse: 2.5rem;
+  --bb-sidebar-row-height: var(--room-sidebar-row-height);
+  --bb-sidebar-row-height-coarse: var(--room-sidebar-row-height-coarse);
+
+  /* Lines: thin, warm brown */
+  --border: #ddd1ae;
+  --border-hairline: #d5c8a2;
+  --border-seam: #e9e0c4;
+  --border-seam-vertical: var(--border-seam);
+  --sidebar-border: #dccfa9;
+  --input: #b8a87b;
+
+  /* Status */
+  --destructive: #b93a1e;
+  --destructive-foreground: #fffdf5;
+  --destructive-text: #9c3017;
+  --warning: #946200;
+  --warning-text: #7a5000;
+  --attention: #a8480a;
+  --success: #4f7a1f;
+  --diff-added: #4f7a1f;
+  --diff-removed: #b93a1e;
+  --pr-merged: #9a5b00;
+
+  /* Terminal */
+  --ansi-0:  #6b5c2a;  --ansi-bg-fg-0:  #fbf6e4;
+  --ansi-1:  #b93a1e;  --ansi-bg-fg-1:  #fffdf5;
+  --ansi-2:  #4f7a1f;  --ansi-bg-fg-2:  #fffdf5;
+  --ansi-3:  #8a5a00;  --ansi-bg-fg-3:  #fffdf5;
+  --ansi-4:  #9a5b00;  --ansi-bg-fg-4:  #fffdf5;
+  --ansi-5:  #a8480a;  --ansi-bg-fg-5:  #fffdf5;
+  --ansi-6:  #7a6230;  --ansi-bg-fg-6:  #fffdf5;
+  --ansi-7:  #8f8250;  --ansi-bg-fg-7:  #2a220e;
+  --ansi-8:  #7d6f3d;  --ansi-bg-fg-8:  #fffdf5;
+  --ansi-9:  #cf4e2e;  --ansi-bg-fg-9:  #fffdf5;
+  --ansi-10: #5f8f2a;  --ansi-bg-fg-10: #fffdf5;
+  --ansi-11: #a36c00;  --ansi-bg-fg-11: #2a220e;
+  --ansi-12: #b06a00;  --ansi-bg-fg-12: #fffdf5;
+  --ansi-13: #c0561a;  --ansi-bg-fg-13: #fffdf5;
+  --ansi-14: #8a7338;  --ansi-bg-fg-14: #fffdf5;
+  --ansi-15: #d8c99a;  --ansi-bg-fg-15: #2a220e;
+}
+
+.dark {
+  --theme-enabled: 1;
+  --theme-id: amber-crt;
+
+  /* Anchors: near-black olive canvas, amber phosphor ink */
+  --canvas: #070803;
+  --ink: #ffbd45;
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --card: #0b0c06;
+  --card-foreground: var(--ink);
+  --popover: #11120a;
+  --popover-foreground: var(--ink);
+  --menu-surface: #0d0e07;
+  --menu-border: #3b2f12;
+  --composer: #0d0e07;
+
+  /* Square terminal surfaces: no shadows, no lift. */
+  --shadow-2xs: none;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+  --shadow-2xl: none;
+  --shadow-lift: none;
+  --shadow-message: none;
+  --shadow-menu: none;
+
+  /* Accent: amber phosphor. Dark text on it, never white. */
+  --primary: #ffbd45;
+  --primary-foreground: #070803;
+  --ring: var(--primary);
+  --timeline-accent: #ffac24;
+  --file-accent: #ffd166;
+
+  /* Text tiers */
+  --muted-foreground: #a09545;
+  --readback-foreground: #948a42;
+  --subtle-foreground: #8a8145;
+  --success-foreground: #a6d96a;
+  --sidebar-foreground: var(--ink);
+  --sidebar-accent-foreground: var(--ink);
+  --secondary-foreground: var(--ink);
+  --accent-foreground: var(--ink);
+
+  /* Surfaces */
+  --sidebar: #090a04;
+  --secondary: #14150b;
+  --accent: #18190d;
+  --muted: #1c1d0f;
+  --surface-recessed: color-mix(in oklab, var(--ink) 5%, transparent);
+  --surface-recessed-solid: #0b0c06;
+  --surface-recessed-soft-solid: #0d0e07;
+  --surface-raised: color-mix(in oklab, var(--ink) 3%, transparent);
+  --surface-raised-solid: #0f1008;
+  --surface-scrim: color-mix(in oklab, var(--canvas) 90%, transparent);
+
+  /* State washes */
+  --state-hover: color-mix(in oklab, var(--ink) 8%, transparent);
+  --state-active: color-mix(in oklab, var(--primary) 14%, transparent);
+  --sidebar-accent: #1b1c0e;
+  --surface-selected: color-mix(in oklab, var(--primary) 14%, transparent);
+  --surface-selected-border: color-mix(in oklab, var(--primary) 45%, transparent);
+  --surface-destructive: color-mix(in oklab, var(--destructive) 9%, transparent);
+  --surface-destructive-border: color-mix(in oklab, var(--destructive) 32%, transparent);
+  --surface-attention: color-mix(in oklab, var(--attention) 13%, transparent);
+  --sidebar-search-match: #241d0b;
+  --sidebar-search-match-border: #ffbd45;
+  --text-selection: color-mix(in oklab, var(--primary) 28%, transparent);
+  --pill-surface: #14150b;
+  --pill-surface-border: #3b2f12;
+  --pill-foreground: var(--ink);
+  --pill-icon: var(--ink);
+  --pill-shadow: none;
+  --pill-surface-selected: #1b1c0e;
+  --pill-surface-selected-border: var(--primary);
+  --skill-mention-foreground: #a6d96a;
+  --harness-command-foreground: #8fd3c8;
+  --brand-discord: #ffbd45;
+  --version-upgrade: var(--ink);
+  --room-sidebar-row-height: 1.625rem;
+  --room-sidebar-row-height-coarse: 2.5rem;
+  --bb-sidebar-row-height: var(--room-sidebar-row-height);
+  --bb-sidebar-row-height-coarse: var(--room-sidebar-row-height-coarse);
+
+  /* Lines: thin, warm amber-brown */
+  --border: #3b2f12;
+  --border-hairline: #332a10;
+  --border-seam: #1f1c0c;
+  --border-seam-vertical: var(--border-seam);
+  --sidebar-border: #2a230f;
+  --input: #5a491c;
+
+  /* Status: red, amber, orange, green */
+  --destructive: #ff6b4a;
+  --destructive-foreground: #070803;
+  --destructive-text: #ff8a70;
+  --warning: #ffb020;
+  --warning-text: #ffbd45;
+  --attention: #ff9519;
+  --success: #a6d96a;
+  --diff-added: #a6d96a;
+  --diff-removed: #ff6b4a;
+  --pr-merged: #ffac24;
+
+  /* Terminal */
+  --ansi-0:  #3a3418;  --ansi-bg-fg-0:  #ffbd45;
+  --ansi-1:  #ff6b4a;  --ansi-bg-fg-1:  #070803;
+  --ansi-2:  #a6d96a;  --ansi-bg-fg-2:  #070803;
+  --ansi-3:  #ffd166;  --ansi-bg-fg-3:  #070803;
+  --ansi-4:  #ffbd45;  --ansi-bg-fg-4:  #070803;
+  --ansi-5:  #ffac24;  --ansi-bg-fg-5:  #070803;
+  --ansi-6:  #e6c37a;  --ansi-bg-fg-6:  #070803;
+  --ansi-7:  #c9b56a;  --ansi-bg-fg-7:  #070803;
+  --ansi-8:  #6f6935;  --ansi-bg-fg-8:  #f5e6b8;
+  --ansi-9:  #ff8a70;  --ansi-bg-fg-9:  #070803;
+  --ansi-10: #b9e58a;  --ansi-bg-fg-10: #070803;
+  --ansi-11: #ffe08a;  --ansi-bg-fg-11: #070803;
+  --ansi-12: #ffd166;  --ansi-bg-fg-12: #070803;
+  --ansi-13: #ffc04d;  --ansi-bg-fg-13: #070803;
+  --ansi-14: #f0d089;  --ansi-bg-fg-14: #070803;
+  --ansi-15: #ffe7a3;  --ansi-bg-fg-15: #070803;
+}
+
+/* Motion sobrio: solo stato reale, mai decorativo. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Shell boot Ambra CRT — CRT → Rail → Bloom, 2000 ms.
+   Vive nel tema (non nel content script) così parte al primo paint,
+   appena Cloudroom applica la palette, senza aspettare i plugin. */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483001;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(255, 189, 69, 0.22), transparent 70%);
+  box-shadow: inset 0 0 60px 10px rgba(255, 189, 69, 0.72);
+  animation: hx-boot-bloom var(--hx-boot-bloom-dur, 900ms) linear var(--hx-boot-bloom-delay, 200ms) 1 both;
+}
+
+html::after {
+  content: "";
+  position: fixed;
+  left: 8%;
+  right: 8%;
+  top: 50%;
+  height: 3px;
+  z-index: 2147483003;
+  pointer-events: none;
+  background: var(--primary, #ffbd45);
+  box-shadow: 0 0 26px 6px rgba(255, 189, 69, 0.85);
+  transform: translateY(-50%) scaleX(0.4);
+  animation: hx-boot-line var(--hx-boot-line-dur, 500ms) linear 1 both;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 8px);
+  left: 12px;
+  right: 12px;
+  height: 14px;
+  z-index: 2147483002;
+  pointer-events: none;
+  box-sizing: border-box;
+  border: 3px solid #0d0e07;
+  outline: 1px solid var(--border, #3a3016);
+  background: linear-gradient(var(--primary, #ffbd45), var(--primary, #ffbd45)) no-repeat;
+  background-size: 0% 100%;
+  opacity: 0;
+  animation:
+    hx-boot-rail var(--hx-boot-rail-dur, 1300ms) linear var(--hx-boot-rail-delay, 200ms) 1 both,
+    hx-boot-rail-fill var(--hx-boot-fill-dur, 770ms) steps(4, jump-start) var(--hx-boot-fill-delay, 500ms) 1 both;
+}
+
+body::after {
+  content: "AMBRA CRT_";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483004;
+  pointer-events: none;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  text-align: center;
+  font-family: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
+  font-size: clamp(34px, 8.2vw, 112px);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: 0.12em;
+  color: var(--primary, #ffbd45);
+  text-shadow: 0 0 18px rgba(255, 189, 69, 0.3), 0 0 42px rgba(255, 189, 69, 0.28);
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+  animation:
+    hx-boot-brand var(--hx-boot-brand-dur, 1500ms) linear var(--hx-boot-brand-delay, 100ms) 1 both,
+    hx-boot-brand-wipe var(--hx-boot-wipe-dur, 560ms) cubic-bezier(0.2, 0.8, 0.2, 1) var(--hx-boot-wipe-delay, 150ms) 1 both;
+}
+
+@keyframes hx-boot-line {
+  0% { opacity: 0; transform: translateY(-50%) scaleX(0.4); }
+  40% { opacity: 1; transform: translateY(-50%) scaleX(1); }
+  100% { opacity: 0; transform: translateY(-50%) scaleX(1); }
+}
+
+@keyframes hx-boot-bloom {
+  0% { opacity: 0; }
+  22% { opacity: 0.7; }
+  66% { opacity: 0.7; }
+  100% { opacity: 0; }
+}
+
+@keyframes hx-boot-rail {
+  0% { opacity: 0; }
+  23% { opacity: 1; }
+  82% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes hx-boot-rail-fill {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+
+@keyframes hx-boot-brand {
+  0% { opacity: 0; }
+  4% { opacity: 1; }
+  7% { opacity: 0.4; }
+  10% { opacity: 1; }
+  68% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes hx-boot-brand-wipe {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+/* CRT turn-on dell'app quando React monta. */
+[data-testid="app-layout-root"] {
+  transform-origin: 50% 50%;
+  animation: hx-boot-crt var(--hx-boot-crt-dur, 600ms) cubic-bezier(0.22, 0.8, 0.3, 1) var(--hx-boot-crt-delay, 200ms) 1 both;
+}
+
+@keyframes hx-boot-crt {
+  0% { opacity: 0; transform: scaleY(0.02); filter: brightness(2); }
+  100% { opacity: 1; transform: scaleY(1); filter: brightness(1); }
+}
+
+/* Ambra Studio — boot interruttori (impostati dal content script). */
+html[data-hx-boot="off"]::before,
+html[data-hx-boot="off"]::after,
+html[data-hx-boot="off"] body::before,
+html[data-hx-boot="off"] body::after {
+  display: none !important;
+  animation: none !important;
+}
+
+html[data-hx-boot="off"] [data-testid="app-layout-root"] {
+  animation: none !important;
+}
+
+html[data-hx-boot-wordmark="off"] body::after {
+  display: none !important;
+  animation: none !important;
+}
+
+@media (max-width: 767px) {
+  html::after { left: 12%; right: 12%; height: 2px; }
+  body::before {
+    top: calc(env(safe-area-inset-top, 0px) + 4px);
+    left: 0;
+    right: 0;
+    height: 5px;
+    border-width: 1px;
+  }
+  body::after {
+    padding: 0 16px;
+    font-size: clamp(30px, 11vw, 64px);
+    letter-spacing: 0.1em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html::before,
+  html::after,
+  body::before,
+  body::after,
+  [data-testid="app-layout-root"] {
+    animation: none;
+  }
+}
