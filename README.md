@@ -15,7 +15,7 @@ Centro unico dell'estetica di Cloudroom: temi, boot CRT, effetti e shell restyle
 - `server.ts` — impostazioni, RPC (`ambra_get`, `ambra_set`, `ambra_theme`), realtime e CLI.
 - `app.tsx` — pannello **Ambra Studio** + runtime overlay che sincronizza la configurazione con il content script.
 - `shell-theme.ts` — content script shell Ambra CRT (stile DOM, scanline, vignette, matrix rain).
-- `themes/amber-crt.css` — tema Ambra CRT con palette, token semantici e boot animato.
+- `themes/amber-crt.css` — tema Ambra CRT con palette, token semantici e boot animato (wordmark in Silkscreen Bold incorporato, OFL in `themes/Silkscreen-OFL.txt`).
 - `themes/matrix.css` — tema Matrix monocromo.
 - `shared/ui.tsx` — Hacker UI Kit condiviso.
 - `shared/format.ts` — configurazione, preset, variabili CSS del boot/matrix, report.
