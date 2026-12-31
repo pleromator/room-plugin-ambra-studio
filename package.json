@@ -1,6 +1,6 @@
 {
   "name": "room-plugin-ambra-studio",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "engines": {
     "room": ">=225.0",

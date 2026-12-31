@@ -43,7 +43,7 @@ Tutte in Cloudroom plugin settings, con default che riproducono il look Ambra CR
 - `server.ts` — backend: settings, RPC, tema via `room.sdk.theme`, realtime, CLI.
 - `app.tsx` — pannello Ambra Studio + runtime overlay.
 - `shell-theme.ts` — content script shell.
-- `themes/amber-crt.css` — palette + boot parametrico + spegnimento boot/wordmark; wordmark `AMBRA CRT_` in Silkscreen Bold (WOFF2 incorporato in base64, licenza OFL in `themes/Silkscreen-OFL.txt`).
+- `themes/amber-crt.css` — palette + boot parametrico + spegnimento boot/wordmark; wordmark `AMBRA CRT_` nel font di sistema di Cloudroom (Inter Variable).
 - `themes/matrix.css` — tema Matrix.
 - `shared/format.ts` — config, preset, variabili CSS, report.
 - `shared/ui.tsx` — Hacker UI Kit condiviso.
